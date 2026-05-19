@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [POSTPRACTICE2Suite]">
+  <test thread-count="5" name="POSTPRACTICE2Test(failed)">
+    <classes>
+      <class name="practiceAPIforMOCK.POST_API_PRACTICE_USING_TESTNG">
+        <methods>
+          <include name="setup"/>
+          <include name="statuscodevalidation"/>
+          <include name="validateresponsebody"/>
+          <include name="createlogfile"/>
+        </methods>
+      </class> <!-- practiceAPIforMOCK.POST_API_PRACTICE_USING_TESTNG -->
+    </classes>
+  </test> <!-- POSTPRACTICE2Test(failed) -->
+</suite> <!-- Failed suite [POSTPRACTICE2Suite] -->

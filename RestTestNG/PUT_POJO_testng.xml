@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"-->
+<suite name="PUT_POJO_Suite">
+  <test thread-count="5" name="PUT_POJO_Test">
+    <classes>
+      <class name="testng_scripts.TestNG_PUT_POJO_TC2"/>
+    </classes>
+  </test> <!-- PUT_POJO_Test -->
+</suite> <!-- PUT_POJO_Suite -->

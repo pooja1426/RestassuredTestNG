@@ -1,0 +1,41 @@
+statuscode is :
+0
+
+endpoint is : 
+https://reqres.in/api/users
+
+requesBtody is : 
+{
+ "name":c"morpheus",
+ "job": "leader"
+}
+
+responseHeader is : 
+Date=Sat, 11 Apr 2026 04:23:49 GMT
+Content-Type=application/json; charset=utf-8
+Content-Length=636
+Connection=keep-alive
+Cross-Origin-Opener-Policy=same-origin
+Cross-Origin-Resource-Policy=same-origin
+Etag=W/"27c-Ndi775ix3s6poPdi9SexL0X0800"
+Nel={"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Origin-Agent-Cluster=?1
+Referrer-Policy=strict-origin-when-cross-origin
+Report-To={"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=0SDnBXrta47Ci3smexrS8Fpi6C%2FjFlUJIufJW61yFUU%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1775881429"}],"max_age":3600}
+Reporting-Endpoints=heroku-nel="https://nel.heroku.com/reports?s=0SDnBXrta47Ci3smexrS8Fpi6C%2FjFlUJIufJW61yFUU%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1775881429"
+Server=cloudflare
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+Via=1.1 heroku-router
+X-Content-Type-Options=nosniff
+X-Dns-Prefetch-Control=off
+X-Download-Options=noopen
+X-Frame-Options=DENY
+X-Permitted-Cross-Domain-Policies=none
+X-Request-Id=d5854a49-acba-1f54-5885-03860d854d30
+X-Xss-Protection=0
+cf-cache-status=DYNAMIC
+CF-RAY=9ea737d2ad1be084-BLR
+
+responsebody is : 
+{"error":"invalid_json","message":"The request body contains invalid JSON.","details":"Unexpected token 'c', ...\"\r\n \"name\":c\"morpheus\"... is not valid JSON","action":"Send well-formed JSON with Content-Type: application/json. If you meant form data, set the correct Content-Type.","docs_url":"https://reqres.in/documentation#requests","example":"curl -X POST https://reqres.in/api/users \\ \n  -H \"Content-Type: application/json\" \\ \n  -d \"{ \\\"name\\\": \\\"morpheus\\\" }\"","requestId":"d5854a49-acba-1f54-5885-03860d854d30","bodyInfo":{"length":44,"preview":"{\r\n \"name\":c\"morpheus\",\r\n \"job\": \"leader\"\r\n}"}}
+
