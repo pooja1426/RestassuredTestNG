@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"-->
+<suite name="Depends_onSuite">
+  <test thread-count="5" name="Depends_onTest">
+    <classes>
+    <class name="testng_scripts.TestNG_Post_TC1_dependsonmethod"/>
+      <class name="testng_scripts.TestNG_Put_TC2_dependsonmethod"/>
+    </classes>
+  </test> <!-- Depends_onTest -->
+</suite> <!-- Depends_onSuite -->

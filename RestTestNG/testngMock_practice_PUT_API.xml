@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"-->
+<suite name="MOCK_PRACTICE_PUT_APISuite">
+  <test thread-count="2" name="mock_practice_put_api_Test">
+    <classes>
+      <class name="practiceAPIforMOCK.Practice_Put_Api_Using_TestNG"/>
+    </classes>
+  </test> <!-- mock_practice_put_api_Test -->
+</suite> <!-- MOCK_PRACTICE_PUT_APISuite -->

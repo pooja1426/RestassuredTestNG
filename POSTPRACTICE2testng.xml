@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"-->
+<suite name="POSTPRACTICE2Suite">
+  <test thread-count="2" name="POSTPRACTICE2Test">
+  <parameter name="req_name" value="morpheus"></parameter>
+<parameter name ="req_job" value="leader"></parameter>
+    <classes>
+      <class name="practiceAPIforMOCK.POST_API_PRACTICE_USING_TESTNG"/>
+    </classes>
+  </test> <!-- POSTPRACTICE2Test -->
+</suite> <!-- POSTPRACTICE2Suite -->

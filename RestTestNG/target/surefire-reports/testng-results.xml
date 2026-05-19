@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-16T16:31:01 IST" name="PUT_POJO_Suite" finished-at="2026-04-16T16:31:04 IST" duration-ms="3546">
+    <groups>
+    </groups>
+    <test started-at="2026-04-16T16:31:01 IST" name="PUT_POJO_Test" finished-at="2026-04-16T16:31:04 IST" duration-ms="3546">
+      <class name="testng_scripts.TestNG_PUT_POJO_TC2">
+        <test-method is-config="true" signature="testSetUp()[pri:0, instance:testng_scripts.TestNG_PUT_POJO_TC2@53045c6c]" started-at="2026-04-16T16:31:01 IST" name="testSetUp" finished-at="2026-04-16T16:31:01 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSetUp -->
+        <test-method signature="executeandValidateStatusCode()[pri:0, instance:testng_scripts.TestNG_PUT_POJO_TC2@53045c6c]" started-at="2026-04-16T16:31:01 IST" name="executeandValidateStatusCode" description="Validate the Status code is 200 for PUT API" finished-at="2026-04-16T16:31:03 IST" duration-ms="2583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executeandValidateStatusCode -->
+        <test-method signature="validateResponseBody()[pri:0, instance:testng_scripts.TestNG_PUT_POJO_TC2@53045c6c]" started-at="2026-04-16T16:31:04 IST" name="validateResponseBody" description="Validate the response body parameters for PUT API" finished-at="2026-04-16T16:31:04 IST" depends-on-methods="testng_scripts.TestNG_PUT_POJO_TC2.executeandValidateStatusCode" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateResponseBody -->
+        <test-method is-config="true" signature="createLogFile()[pri:0, instance:testng_scripts.TestNG_PUT_POJO_TC2@53045c6c]" started-at="2026-04-16T16:31:04 IST" name="createLogFile" finished-at="2026-04-16T16:31:04 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createLogFile -->
+      </class> <!-- testng_scripts.TestNG_PUT_POJO_TC2 -->
+    </test> <!-- PUT_POJO_Test -->
+  </suite> <!-- PUT_POJO_Suite -->
+</testng-results>

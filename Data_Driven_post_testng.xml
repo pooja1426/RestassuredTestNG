@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"-->
+<suite name="Data_Driven_Post_Suite">
+  <test name="Data_Driven_post_Test">
+  <parameter name ="req_name" value="pooja"></parameter>
+  <parameter name="req_job" value="SDET"></parameter>
+    <classes>
+      <class name="testng_scripts.Data_Driven_Post_Method"/>
+    </classes>
+  </test> <!-- Data_Driven_post_Test -->
+  
+  <test name="Data_Driven_post_Test1">
+  <parameter name ="req_name" value="xyz"></parameter>
+  <parameter name="req_job" value="QASDET"></parameter>
+    <classes>
+      <class name="testng_scripts.Data_Driven_Post_Method"/>
+    </classes>
+  </test> <!-- Data_Driven_post_Test -->
+</suite> <!-- Data_Driven_Post_Suite -->

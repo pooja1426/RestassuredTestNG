@@ -1,0 +1,60 @@
+statuscode is :
+201
+
+endpoint is : 
+https://reqres.in/api/users
+
+requesBtody is : 
+{
+ "name":"req_name",
+ "job" :"req_job"
+}
+
+responseHeader is : 
+Date=Fri, 17 Apr 2026 14:25:36 GMT
+Content-Type=application/json; charset=utf-8
+Content-Length=492
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Cache-Control=no-store
+Cross-Origin-Opener-Policy=same-origin
+Cross-Origin-Resource-Policy=same-origin
+Etag=W/"1ec-MZ0lj6IXlk/8OPznAoTA5CDmZ58"
+Nel={"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Origin-Agent-Cluster=?1
+Ratelimit-Limit=20
+Ratelimit-Policy=20;w=60
+Ratelimit-Remaining=19
+Ratelimit-Reset=60
+Referrer-Policy=strict-origin-when-cross-origin
+Report-To={"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=sVtFJZhNRBjAiqBfgTL%2BPg8wMjAKaDWs6%2FBnxD8LPlw%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1776435936"}],"max_age":3600}
+Reporting-Endpoints=heroku-nel="https://nel.heroku.com/reports?s=sVtFJZhNRBjAiqBfgTL%2BPg8wMjAKaDWs6%2FBnxD8LPlw%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1776435936"
+Server=cloudflare
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+Via=1.1 heroku-router
+X-Content-Type-Options=nosniff
+X-Dns-Prefetch-Control=off
+X-Download-Options=noopen
+X-Frame-Options=DENY
+X-Permitted-Cross-Domain-Policies=none
+X-Powered-By=ReqRes.in - Deploy backends in 30 seconds
+X-Ratelimit-Limit=250
+X-Ratelimit-Remaining=240
+X-Ratelimit-Reset=1776470400
+X-Reqres-Docs=https://reqres.in
+X-Reqres-Message=This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates=https://app.reqres.in/templates
+X-Reqres-Tip=Generate a complete backend from a description - app.reqres.in/dashboard
+X-Reqres-Trial=true
+X-Reqres-Trial-Days-Remaining=0
+X-Reqres-Trial-Expires=2026-04-03T08:59:49.460Z
+X-Reqres-Upgrade=https://app.reqres.in/upgrade
+X-Request-Id=03430df1-9fc8-1f7e-60f6-a117c98e45ac
+X-Robots-Tag=noindex, nofollow
+X-Xss-Protection=0
+cf-cache-status=DYNAMIC
+CF-RAY=9edc199ad971cf00-BLR
+
+responsebody is : 
+{"name":"req_name","job":"req_job","id":"321","createdAt":"2026-04-17T14:25:36.748Z","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_b","message":"This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.","cta":{"label":"Get started","url":"https://app.reqres.in/upgrade"},"context":"legacy_success"}}
+

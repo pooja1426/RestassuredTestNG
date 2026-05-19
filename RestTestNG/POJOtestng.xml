@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"-->
+<suite name="POJOSuite">
+  <test  name="POJOTest">
+    <classes>
+      <class name="testng_scripts.TestNG_Post_POJO_TC1"/>
+    </classes>
+  </test> <!-- POJOTest -->
+</suite> <!-- POJOSuite -->
